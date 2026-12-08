@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 48px 20px;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.75;
+    color: #2b332f;
+    background: radial-gradient(circle at top, #ebe6da 0%, #f4f1ea 55%, #e8e2d5 100%);
+}
+
+.container {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: #fcfbf7;
+    padding: 52px 56px;
+    border: 1px solid #d9d1c0;
+    border-top: 6px solid #1e4d4b;
+    border-radius: 6px;
+    box-shadow: 0 18px 45px rgba(38, 46, 42, 0.09);
+}
+
+header {
+    text-align: center;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #d9d1c0;
+}
+
+h1 {
+    margin: 0 0 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 3rem;
+    font-weight: normal;
+    letter-spacing: 0.04em;
+    color: #1a4341;
+}
+
+.subtitle {
+    margin: 0 0 28px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    color: #6a6459;
+    font-size: 1.15rem;
+}
+
+.event-date {
+    display: inline-block;
+    margin: 26px 0 12px;
+    padding: 7px 20px;
+    background-color: #e7efec;
+    color: #1a4341;
+    border: 1px solid #b5c9c2;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+header p:last-child {
+    max-width: 640px;
+    margin: 8px auto 0;
+    color: #4a524d;
+}
+
+section {
+    padding: 34px 0;
+    border-bottom: 1px solid #e6dfd1;
+}
+
+h2 {
+    margin: 0 0 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.6rem;
+    font-weight: normal;
+    color: #8c4a32;
+    letter-spacing: 0.02em;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e9e2d4;
+}
+
+h3 {
+    margin: 22px 0 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+    font-weight: normal;
+    color: #1a4341;
+}
+
+/* Gallerie immagini: sempre sulla stessa riga e responsive */
+.gallery {
+    display: flex;
+    gap: 16px;
+    flex-wrap: nowrap;
+}
+
+.gallery img {
+    display: block;
+    flex: 1 1 0;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    border: 5px solid #ffffff;
+    outline: 1px solid #d4cbb8;
+    border-radius: 4px;
+    object-fit: cover;
+    box-shadow: 0 6px 16px rgba(44, 53, 49, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery img:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(26, 67, 65, 0.18);
+}
+
+/* Tabelle */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border: 1px solid #d9d1c0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 13px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e6dfd1;
+}
+
+thead th {
+    background-color: #1a4341;
+    color: #fcfbf7;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    letter-spacing: 0.04em;
+    font-size: 0.95rem;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f6f3ec;
+}
+
+tbody tr:hover {
+    background-color: #eaf1ee;
+}
+
+tfoot th,
+tfoot td {
+    background-color: #e7efec;
+    color: #1a4341;
+    border-top: 2px solid #b5c9c2;
+    border-bottom: none;
+}
+
+/* Liste e checklist */
+ul {
+    margin: 8px 0;
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.checklist {
+    list-style: none;
+    padding-left: 0;
+}
+
+.checklist li {
+    padding: 11px 16px;
+    margin-bottom: 8px;
+    background-color: #f6f3ec;
+    border-left: 4px solid #1a4341;
+    border-radius: 0 4px 4px 0;
+    transition: background-color 0.2s ease;
+}
+
+.checklist li:hover {
+    background-color: #efeae0;
+}
+
+a {
+    color: #8c4a32;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px dotted #8c4a32;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+a:hover {
+    color: #1a4341;
+    border-bottom: 1px solid #1a4341;
+}
+
+/* Footer */
+footer {
+    padding-top: 32px;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: #6a6459;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+}
